@@ -30,6 +30,7 @@
         {
             button1 = new Button();
             textBox1 = new TextBox();
+            label1 = new Label();
             SuspendLayout();
             // 
             // button1
@@ -49,11 +50,21 @@
             textBox1.Size = new Size(302, 23);
             textBox1.TabIndex = 1;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(193, 120);
+            label1.Name = "label1";
+            label1.Size = new Size(38, 15);
+            label1.TabIndex = 2;
+            label1.Text = "label1";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(label1);
             Controls.Add(textBox1);
             Controls.Add(button1);
             Name = "Form1";
@@ -66,5 +77,6 @@
 
         private Button button1;
         private TextBox textBox1;
+        private Label label1;
     }
 }
