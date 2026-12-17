@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build Output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Database
+*.mdf
+*.ldf
+*.bak
+
+# Log Files
+*.log
+
+# Local Configuration
+.env
+appsettings.Local.json
